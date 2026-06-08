@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Statue of Liberty | Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:black;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* SECTION STYLE */
+.section{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 15%;
+    position:relative;
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* Dark overlay */
+.overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.9));
+}
+
+/* Content */
+.content{
+    position:relative;
+    z-index:2;
+    max-width:900px;
+}
+
+/* Headings */
+h1,h2{
+    font-weight:800;
+    margin-bottom:20px;
+    font-size:3rem;
+    letter-spacing:2px;
+    text-shadow:0 0 30px rgba(0,255,200,0.9);
+}
+
+/* Paragraph animation */
+p{
+    font-size:1.2rem;
+    line-height:1.8;
+    opacity:0;
+    transform:translateY(50px);
+    transition:1.2s ease;
+}
+
+.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Light moving effect */
+body::before{
+    content:"";
+    position:fixed;
+    width:200%;
+    height:200%;
+    background:radial-gradient(circle at 30% 30%, rgba(0,255,200,0.2), transparent 40%);
+    animation:moveLight 15s infinite linear;
+    z-index:-1;
+}
+
+@keyframes moveLight{
+    0%{transform:translate(0,0);}
+    50%{transform:translate(-10%,-10%);}
+    100%{transform:translate(0,0);}
+}
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<div class="section" style="background-image:url('./image/1foto.jpg');">
+<div class="overlay"></div>
+<div class="content">
+<h1>The Statue of Liberty</h1>
+<p>A timeless symbol of freedom and hope.</p>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="section" style="background-image:url('./image/2foto.jpg');">
+<div class="overlay"></div>
+<div class="content">
+<h2>Historical Background</h2>
+<p>
+The Statue of Liberty was a gift from France to the United States in 1886.
+It celebrates freedom, democracy, and international friendship.
+</p>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="section" style="background-image:url('./image/3\ foto.jpg');">
+<div class="overlay"></div>
+<div class="content">
+<h2>The Creator</h2>
+<p>
+The monument was designed by Frédéric Auguste Bartholdi,
+while Gustave Eiffel engineered the internal structure.
+</p>
+</div>
+</div>
+
+<!-- 4 -->
+<div class="section" style="background-image:url('./image/4foto.jpg');">
+<div class="overlay"></div>
+<div class="content">
+<h2>Symbolism</h2>
+<p>
+The torch represents enlightenment.
+The tablet shows July 4, 1776.
+Broken chains symbolize freedom from oppression.
+</p>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="section" style="background-image:url('./image/foto5.jpg');">
+<div class="overlay"></div>
+<div class="content">
+<h2>Architecture</h2>
+<p>
+The statue is 93 meters tall including the pedestal.
+It is made of copper sheets supported by a steel framework.
+</p>
+</div>
+</div>
+
+<!-- 6 -->
+<div class="section" style="background-image:url('./image/6foto.jpg');">
+<div class="overlay"></div>
+<div class="content">
+<h2>Immigration</h2>
+<p>
+For millions of immigrants, the statue was the first sign of a new beginning in America.
+</p>
+</div>
+</div>
+
+<!-- 7 -->
+<div class="section" style="background-image:url('./image/7foto.jpg');">
+<div class="overlay"></div>
+<div class="content">
+<h2>Cultural Impact</h2>
+<p>
+It appears in films, literature, and media as a universal symbol of freedom.
+</p>
+</div>
+</div>
+
+<!-- 8 -->
+<div class="section" style="background-image:url('./image/8foto.jpg');">
+<div class="overlay"></div>
+<div class="content">
+<h2>Restoration</h2>
+<p>
+In 1986, the statue underwent major restoration to preserve it for future generations.
+</p>
+</div>
+</div>
+
+<!-- 9 -->
+<div class="section" style="background-image:url('./image/9foto.jpg');">
+<div class="overlay"></div>
+<div class="content">
+<h2>Modern Meaning</h2>
+<p>
+Today, it continues to inspire millions around the world.
+</p>
+</div>
+</div>
+
+<!-- 10 -->
+<div class="section" style="background-image:url('./image/10foto.jpg');">
+<div class="overlay"></div>
+<div class="content">
+<h2>Conclusion</h2>
+<p>
+The Statue of Liberty stands as a powerful reminder that freedom and hope are eternal values.
+
+
+
+
+
+
+
+
+
+
+
+Авторы Женишов Байэл Давузов Муслим Ягуза ризван 
+</p>
+</div>
+</div>
+
+<script>
+const texts=document.querySelectorAll("p");
+window.addEventListener("scroll",()=>{
+texts.forEach(el=>{
+const pos=el.getBoundingClientRect().top;
+if(pos<window.innerHeight-100){
+el.classList.add("visible");
+}
+});
+});
+</script>
+
+</body>
+<div></div>
+</html>
